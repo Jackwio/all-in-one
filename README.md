@@ -15,10 +15,3 @@
 - `assets/styles.css`：視覺樣式與響應式版面
 - `tests/page-structure.test.sh`：頁面結構與關鍵字串檢查
 
-## 本機查看與測試
-1. 以瀏覽器直接開啟 `index.html`。
-2. 執行測試命令：
-
-```bash
-bash tests/page-structure.test.sh
-```
